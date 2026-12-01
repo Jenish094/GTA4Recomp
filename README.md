@@ -1,3 +1,11 @@
+> [!CAUTION]
+> # ⚠️ REPOSITORY OBSOLETE - MOVED TO NEW REPO
+> **This repository is no longer maintained and is now obsolete.**
+> 
+> Active development of the new version has moved to:
+> ###  [https://github.com/jenish094/ivrecomp](https://github.com/jenish094/ivrecomp)
+
+
 GTA4Recomp
 GTA4 (USA) copy of the game was used for this
 
